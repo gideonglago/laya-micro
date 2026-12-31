@@ -12,10 +12,10 @@ license: MIT
 authors:
   - family-names: Glago
     given-names: Gideon
-    alias: osamabinIaggin
+    alias: gideonglago
     country: GH
 # TODO: confirm this URL once laya-micro is pushed.
-repository-code: "https://github.com/osamabinIaggin/laya-micro"
+repository-code: "https://github.com/gideonglago/laya-micro"
 # TODO: add `version:` and `date-released: YYYY-MM-DD` at the first tagged release.
 keywords:
   - laya

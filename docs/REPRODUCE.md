@@ -41,7 +41,7 @@ These are Apple M3 Pro, CPU numbers. Latency does not transfer between CPU archi
 ## 2. Install
 
 ```bash
-git clone https://github.com/osamabinIaggin/laya-micro.git
+git clone https://github.com/gideonglago/laya-micro.git
 cd laya-micro
 python3 -m venv .venv
 source .venv/bin/activate

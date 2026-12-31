@@ -69,7 +69,7 @@ What matters is how finely scales are allocated, not which modules you quantize.
 ## Install
 
 ```bash
-git clone https://github.com/osamabinIaggin/laya-micro
+git clone https://github.com/gideonglago/laya-micro
 cd laya-micro
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -209,4 +209,4 @@ MIT for laya-micro's own code — see [LICENSE](LICENSE).
 
 Laya's weights are Apache-2.0, copyright Convai Innovations. Any Laya weights or derivatives you produce with these scripts stay under that licence, with attribution in [NOTICE](NOTICE). Apache-2.0 section 4 requires retaining attribution notices and stating significant changes: **pruning the vocabulary and quantizing the weights are significant changes**, and `NOTICE` carries the statement of exactly what was changed, written to be copied verbatim if you redistribute a derived checkpoint.
 
-Built as a companion to [zeus-picrawler](https://github.com/osamabinIaggin/zeus-picrawler), a SunFounder PiCrawler quadruped. By Gideon Glago.
+Built as a companion to [zeus-picrawler](https://github.com/gideonglago/zeus-picrawler), a SunFounder PiCrawler quadruped. By Gideon Glago.
